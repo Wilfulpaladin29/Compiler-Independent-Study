@@ -14,15 +14,3 @@ class SymbolTable:
         else:
             return "Semantic Error: variable not found"
         
-globalTable = SymbolTable()
-
-globalTable.declare("x", "int")
-globalTable.declare("y", "float")
-globalTable.declare("x", "float") 
-print(globalTable.symbol_table)
-
-print(globalTable.resolve("x"))
-print(globalTable.resolve("y"))
-print(globalTable.resolve("z"))
-
-
