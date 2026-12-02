@@ -79,28 +79,3 @@ class Block:
 class Program:
     def __init__(self, statements):
         self.statements = statements
-class Number:
-    def __init__(self, value):
-        self.value = value
-
-class Bool:
-    def __init__(self, value):
-        self.value = value
-
-class BinaryOp:
-    def __init__(self, operator, left, right):
-        self.operator = operator
-        self.left = left
-        self.right = right
-
-class Character:
-    def __init__(self, character):
-        self.character = character
-
-class String:
-    def __init__(self, string):
-        self.string = string
-
-class Variable:
-    def __init__(self, identity):
-        self.identity = identity
