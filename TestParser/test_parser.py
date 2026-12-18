@@ -1,6 +1,7 @@
 from lexer import MyLexer
 from parser import MyParser
 from pprint import pprint
+from semantic_analyzer import Analyze
 
 lexer = MyLexer()
 parser = MyParser()
@@ -43,6 +44,7 @@ ip(negNum);
 
 print("\n=== AST ===")
 ast = parser.parse(lexer.tokenize(source))
+myAnalyze = Analyze(ast)
 
 print("Program:", type(ast).__name__)
 
